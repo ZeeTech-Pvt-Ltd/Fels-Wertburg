@@ -1,4 +1,5 @@
 import localFont from 'next/font/local';
+import Script from 'next/script';
 import { LegalProvider } from '../src/components/LegalModal.jsx';
 import './globals.css';
 
@@ -25,6 +26,9 @@ export const metadata = {
   description:
     'Fels Wertburg AI helps Australians research cryptocurrency markets with AI-assisted scanning, charts, alerts and education.',
   icons: { icon: '/favicon.svg' },
+  verification: {
+    google: '3JK0KDVofpBe4kRwR--BP8sQBEdsvz9Bc4-or8PVgds',
+  },
 };
 
 export const viewport = {
@@ -67,6 +71,16 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en-AU" className={`${inter.variable} ${manrope.variable}`}>
       <body>
+        <Script
+          id="gtm-script"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-MB89CW6B"
+          strategy="afterInteractive"
+        />
+        <Script id="gtm-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`}
+        </Script>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

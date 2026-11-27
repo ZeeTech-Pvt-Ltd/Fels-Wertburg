@@ -18,6 +18,10 @@ export const LEGAL_DOCS = {
         body: 'To show live cryptocurrency prices, the site requests public market data from CoinGecko. That request may share your IP address with CoinGecko, but it does not include your name, email address or anything you enter into the registration form. CoinGecko handles that technical data under its own privacy policy.',
       },
       {
+        heading: 'Analytics And Tags',
+        body: 'We use Google Tag Manager to manage site tags, and it may load analytics tools such as Google Analytics. These tools record information about how the site is used, such as the pages you visit, the time you spend on them, your approximate location, and your browser and device details. Google may process your IP address as part of this service. We do not use these tools to serve advertising or build advertising profiles. You can read more in Google’s privacy policy.',
+      },
+      {
         heading: 'Storage And Security',
         body: 'We apply reasonable administrative, technical and physical safeguards to protect personal information, and we retain it only for as long as needed for the purposes described in this policy or as required by law.',
       },
@@ -38,11 +42,11 @@ export const LEGAL_DOCS = {
       },
       {
         heading: 'Cookies And Similar Technologies We Use',
-        body: 'We keep the cookies used on this website to a minimum. Where cookies or similar local storage are used, they are strictly necessary for the site to function (for example, remembering selections you have made on a page). We do not run advertising or profiling cookies on this website, and we do not sell information collected through cookies.',
+        body: 'We keep the cookies used on this website to a minimum. Some are strictly necessary for the site to function (for example, remembering selections you have made on a page). We also use Google Tag Manager, which may load analytics tools such as Google Analytics. Those tools may set cookies that help us understand how visitors use the site. We do not run advertising or profiling cookies, and we do not sell information collected through cookies.',
       },
       {
         heading: 'Third Party Services',
-        body: 'Like most websites, we rely on a small number of external services to deliver the site (for example, our registration provider that securely processes the sign-up form, and CoinGecko, which supplies public cryptocurrency prices). These providers may use cookies or similar technology under their own policies, which we encourage you to review.',
+        body: 'Like most websites, we rely on a small number of external services to deliver the site (for example, our registration provider that securely processes the sign-up form, CoinGecko, which supplies public cryptocurrency prices, and Google Tag Manager and Google Analytics, which help us understand how the site is used). These providers may use cookies or similar technology under their own policies, which we encourage you to review.',
       },
       {
         heading: 'Your Choices',
