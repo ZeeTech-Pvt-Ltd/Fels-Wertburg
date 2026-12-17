@@ -95,7 +95,10 @@ export default function CompactHero({
 export function HeroPanel({ title, badge, children }) {
   return (
     <div className="relative min-w-0">
-      <div aria-hidden="true" className="absolute -inset-2 rounded-[2rem] bg-accent/10 blur-xl" />
+      <div
+        aria-hidden="true"
+        className="absolute -inset-2 hidden rounded-[2rem] bg-accent/10 blur-xl lg:block"
+      />
       <div className="relative min-w-0 rounded-3xl border border-white/15 bg-primary-deep/50 p-5 shadow-soft backdrop-blur-sm sm:p-6">
         <div className="flex items-center justify-between gap-3">
           <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-white/70">
