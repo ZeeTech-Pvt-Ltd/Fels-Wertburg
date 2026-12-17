@@ -184,7 +184,7 @@
 .ab-cta-band .inner { position: relative; border-radius: 30px; overflow: hidden; }
 .ab-cta-band img.photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .ab-cta-band .veil { position: absolute; inset: 0; background: linear-gradient(115deg, rgba(11, 44, 71, 0.93), rgba(18, 59, 93, 0.78) 55%, rgba(30, 111, 140, 0.72)); }
-.ab-cta-band .cnt { position: relative; padding: 40px 15px; text-align: center; font-weight: 600; }
+.ab-cta-band .cnt { position: relative; padding: 40px 15px; text-align: center; }
 .ab-cta-band h2 { color: #fff; font-size: clamp(1.8rem, 4vw, 2.7rem); letter-spacing: -0.015em; }
 .ab-cta-band p { color: rgba(255, 255, 255, 0.8); margin: 14px auto 0; max-width: 52ch; font-size: 16px; }
 .ab-cta-band .btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 30px; }
