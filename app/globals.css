@@ -132,4 +132,15 @@
     font-size: 1.5rem !important;
     line-height: 1.2;
   }
+
+  button,
+  .btn-primary,
+  .btn-ghost,
+  .ab-btn-solid,
+  .ab-btn-line,
+  .btn-ghostw,
+  a[class*="rounded-full"][class*="text-sm"],
+  a[class*="rounded-full"][class*="text-base"] {
+    font-size: 14px !important;
+  }
 }
