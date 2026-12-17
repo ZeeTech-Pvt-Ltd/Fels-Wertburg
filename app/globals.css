@@ -111,3 +111,25 @@
     @apply inline-flex items-center justify-center gap-2 rounded-full border border-primary/25 bg-white/70 px-6 py-3 text-sm font-semibold text-primary backdrop-blur transition hover:border-primary/60 hover:bg-white;
   }
 }
+
+/* 320px phones: compact base type and headings so content fits comfortably. */
+@media (max-width: 320px) {
+  html {
+    font-size: 15px;
+  }
+
+  p.text-lg,
+  p.ab-lede {
+    font-size: 15px !important;
+  }
+
+  h1 {
+    font-size: 1.75rem !important;
+    line-height: 1.1;
+  }
+
+  h2[class*="text-[clamp("] {
+    font-size: 1.5rem !important;
+    line-height: 1.2;
+  }
+}

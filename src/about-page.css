@@ -203,3 +203,14 @@
 @media (prefers-reduced-motion: reduce) {
   .rv { opacity: 1; transform: none; transition: none; }
 }
+
+/* 320px phones: reduce About page fixed-size body copy and section headings. */
+@media (max-width: 320px) {
+  .ab-sec-head .ab-sub,
+  .ab-story-copy p,
+  .ab-cta-band p { font-size: 15px; }
+  .ab-sec-head h2,
+  .ab-cta-band h2 { font-size: 24px; }
+  .ab-card h3 { font-size: 17px; }
+  .ab-promise-box p { font-size: 17px; }
+}
