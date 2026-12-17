@@ -27,9 +27,9 @@ export default function Hero() {
         />
       </div>
 
-      <div className="shell section relative grid items-center gap-14 lg:grid-cols-12 lg:gap-10">
+      <div className="shell section relative grid grid-cols-1 items-center gap-14 lg:grid-cols-12 lg:gap-10">
         {/* ------------------------- Left: copy ------------------------- */}
-        <div className="lg:col-span-6">
+        <div className="min-w-0 lg:col-span-6">
           <p className="eyebrow" style={{ letterSpacing: '1px' }}>
             <LogoMark className="h-4 w-4 text-accent-dark" />
             Smart Tools for Modern Markets
@@ -75,7 +75,7 @@ export default function Hero() {
         </div>
 
         {/* ------------------------- Right: dashboard visual ------------------------- */}
-        <div className="lg:col-span-6">
+        <div className="min-w-0 lg:col-span-6">
           <div
             aria-hidden="true"
             className="relative mx-auto w-full max-w-lg lg:max-w-none"

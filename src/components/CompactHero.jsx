@@ -34,8 +34,8 @@ export default function CompactHero({
         />
       </div>
 
-      <div className="shell relative grid items-center gap-8 py-10 sm:py-14 lg:grid-cols-12 lg:gap-12">
-        <div className="lg:col-span-6">
+      <div className="shell relative grid grid-cols-1 items-center gap-8 py-10 sm:py-14 lg:grid-cols-12 lg:gap-12">
+        <div className="min-w-0 lg:col-span-6">
           <p className="inline-flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.18em] text-accent">
             <span aria-hidden="true" className="h-px w-6 bg-accent/60" />
             {eyebrow}
@@ -86,7 +86,7 @@ export default function CompactHero({
           ) : null}
         </div>
 
-        <div className="lg:col-span-6">{children}</div>
+        <div className="min-w-0 lg:col-span-6">{children}</div>
       </div>
     </section>
   );
@@ -94,9 +94,9 @@ export default function CompactHero({
 
 export function HeroPanel({ title, badge, children }) {
   return (
-    <div className="relative">
+    <div className="relative min-w-0">
       <div aria-hidden="true" className="absolute -inset-2 rounded-[2rem] bg-accent/10 blur-xl" />
-      <div className="relative rounded-3xl border border-white/15 bg-primary-deep/50 p-5 shadow-soft backdrop-blur-sm sm:p-6">
+      <div className="relative min-w-0 rounded-3xl border border-white/15 bg-primary-deep/50 p-5 shadow-soft backdrop-blur-sm sm:p-6">
         <div className="flex items-center justify-between gap-3">
           <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-white/70">
             {title}
