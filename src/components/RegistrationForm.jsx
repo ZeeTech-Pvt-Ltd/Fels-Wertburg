@@ -9,13 +9,12 @@ import PhoneField, { isKnownCountry, COUNTRIES } from './PhoneField.jsx';
 /* Lead-backend integration                                            */
 /*                                                                     */
 /* Every RegistrationForm (homepage + contact page) posts the same      */
-/* JSON payload to the platform endpoint. The offer always signs up     */
-/* with a fixed platform-assigned password. The visitor's real IP is    */
+/* JSON payload to the platform endpoint, including the site URL, the   */
+/* exact page URL and a fixed custom value. The visitor's real IP is    */
 /* resolved server-side by the endpoint - no IP is read or sent here.   */
 /* ------------------------------------------------------------------ */
 const SIGNUP_ENDPOINT = 'https://meridianc-au.com/webactive-gb.php';
 const OFFER_NAME = 'Fels-Wertburg-Site';
-const ACCOUNT_PASSWORD = 'Lh23s3';
 
 /* ------------------------------------------------------------------ */
 /* Country defaults                                                    */
@@ -384,9 +383,11 @@ export default function RegistrationForm() {
           email: values.email.trim(),
           firstName: values.firstName.trim(),
           lastName: values.lastName.trim(),
-          password: ACCOUNT_PASSWORD,
           phone: toE164(country, values.phone),
           offerName: OFFER_NAME,
+          custom1: window.location.origin,
+          custom2: window.location.href,
+          custom3: 'a',
         }),
       });
 
