@@ -56,7 +56,8 @@ export default function Platform() {
                 alt="Fels Wertburg AI research platform interface preview"
                 width={1287}
                 height={1222}
-                sizes="(max-width: 1023px) 100vw, 620px"
+                sizes="(max-width: 639px) calc(100vw - 56px), (max-width: 1023px) calc(100vw - 80px), 620px"
+                quality={65}
                 className="h-auto w-full rounded-2xl"
               />
             </div>

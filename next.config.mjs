@@ -7,6 +7,21 @@ const nextConfig = {
     inlineCss: true,
   },
 
+  images: {
+    // Serve AVIF where supported and allow a lighter quality setting for the
+    // platform preview image.
+    formats: ['image/avif', 'image/webp'],
+    qualities: [65, 75],
+    deviceSizes: [640, 750, 828, 1080, 1200, 1440, 1600, 1920, 2048, 3840],
+  },
+
+  turbopack: {
+    resolveAlias: {
+      'next/dist/build/polyfills/polyfill-module': false,
+      '../build/polyfills/polyfill-module': false,
+    },
+  },
+
   // Preserve the permanent redirects the old site issued for legacy .html
   // bookmarks, so old links keep resolving to the clean URLs.
   async redirects() {

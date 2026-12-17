@@ -74,9 +74,9 @@ export default function RootLayout({ children }) {
         <Script
           id="gtm-script"
           src="https://www.googletagmanager.com/gtm.js?id=GTM-MB89CW6B"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
-        <Script id="gtm-init" strategy="afterInteractive">
+        <Script id="gtm-init" strategy="lazyOnload">
           {`window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());`}
