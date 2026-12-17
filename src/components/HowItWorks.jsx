@@ -86,12 +86,7 @@ export default function HowItWorks() {
         </div>
 
         <div className="mt-14 text-center">
-          <a
-            href="https://vectorai360.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-primary"
-          >
+          <a href="#register" className="btn-primary">
             Get Started Today
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </a>

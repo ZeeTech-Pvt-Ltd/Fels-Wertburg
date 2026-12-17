@@ -93,12 +93,7 @@ export default function FAQPage() {
                   Create your free account on the homepage: all we need are basic contact details,
                   and you can explore the platform right away.
                 </p>
-                <Link
-                  href="https://vectorai360.com/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn-primary mt-5 w-full"
-                >
+                <Link href="/#register" className="btn-primary mt-5 w-full">
                   Get Started
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>

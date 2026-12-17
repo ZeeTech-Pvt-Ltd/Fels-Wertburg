@@ -228,9 +228,7 @@ export default function ReviewsPage() {
               </p>
               <div className="mt-9">
                 <Link
-                  href="https://vectorai360.com/"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="/#register"
                   className="inline-flex items-center justify-center gap-2 rounded-full bg-accent px-8 py-4 text-base font-bold text-primary-deep shadow-glow transition hover:-translate-y-0.5 hover:bg-white"
                 >
                   Get Started

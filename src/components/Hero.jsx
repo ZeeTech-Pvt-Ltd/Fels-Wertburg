@@ -46,12 +46,7 @@ export default function Hero() {
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-            <a
-              href="https://vectorai360.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-primary"
-            >
+            <a href="#register" className="btn-primary">
               Get Started
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
